@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0a0a0f">
+  <meta name="description" content="Privacy Policy for Pulse — an independent, privacy-first music player for Android.">
+  <title>Pulse Music · Privacy Policy</title>
+  <link rel="stylesheet" href="./style.css">
+  <style>
+    .doc-card {
+      max-width: 720px;
+      width: 100%;
+      padding: 32px 28px;
+      text-align: left;
+    }
+    .doc-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 24px;
+      flex-wrap: wrap;
+    }
+    .doc-title {
+      font-size: 1.75rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 6px;
+    }
+    .doc-updated {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      margin-bottom: 24px;
+    }
+    .doc-section {
+      margin-bottom: 22px;
+    }
+    .doc-section h2 {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--text-main);
+      margin-bottom: 8px;
+    }
+    .doc-section p,
+    .doc-section li {
+      font-size: 0.94rem;
+      color: var(--text-secondary);
+      line-height: 1.65;
+    }
+    .doc-section ul {
+      padding-left: 20px;
+      margin-top: 6px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .doc-section a {
+      color: var(--primary-hover);
+      text-decoration: none;
+    }
+    .doc-section a:hover {
+      text-decoration: underline;
+    }
+    .doc-nav {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-top: 28px;
+      padding-top: 20px;
+      border-top: 1px solid var(--bg-card-border);
+    }
+    .doc-nav a {
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+      text-decoration: none;
+      padding: 8px 14px;
+      border-radius: var(--radius-full);
+      background: var(--bg-elevated);
+      border: 1px solid var(--bg-card-border);
+    }
+    .doc-nav a:hover {
+      color: var(--text-main);
+      border-color: var(--primary);
+    }
+  </style>
+</head>
+<body>
+  <div class="bg-glow-orb orb-primary"></div>
+  <div class="bg-glow-orb orb-accent"></div>
+
+  <main class="main-card doc-card">
+    <div class="doc-header">
+      <div class="brand-header" style="margin-bottom: 0;">
+        <div class="brand-icon">
+          <svg viewBox="0 0 24 24">
+            <path d="M12 3v10.55c-.59-.34-1.27-.55-2-.55-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4V7h4V3h-6z"/>
+          </svg>
+        </div>
+        <span class="brand-title">PULSE</span>
+        <span class="brand-badge">Privacy</span>
+      </div>
+    </div>
+
+    <h1 class="doc-title">Privacy Policy</h1>
+    <p class="doc-updated">Effective date: December 18, 2026</p>
+
+    <section class="doc-section">
+      <h2>1. Overview</h2>
+      <p>
+        Pulse (<code>com.techfisher.pulsestream</code>) is an independent, open-source music player and streaming client for Android. Pulse has <strong>no developer-operated backend servers</strong>, displays no ads, and collects no analytics or telemetry.
+      </p>
+      <p style="margin-top: 8px;">
+        Pulse is not affiliated with, endorsed by, or connected to Google, YouTube, or YouTube Music.
+      </p>
+    </section>
+
+    <section class="doc-section">
+      <h2>2. Data Stored on Your Device</h2>
+      <p>The following data is created and stored locally in private app storage on your phone and is never sent to the developer:</p>
+      <ul>
+        <li><strong>Playback &amp; Replay stats:</strong> Listening history, play counts, and Replay summaries.</li>
+        <li><strong>Library &amp; Downloads:</strong> Downloaded songs, Smart Downloads, saved lyrics, animated covers, and custom playlist artwork.</li>
+        <li><strong>Preferences &amp; Backups:</strong> App settings, theme/layout choices, EQ profiles, and any backup files you choose to export.</li>
+        <li><strong>Optional Account Credentials:</strong> If you sign in to YouTube Music, Discord, or Telegram, your session tokens/cookies are stored locally in private app storage so those integrations work.</li>
+      </ul>
+    </section>
+
+    <section class="doc-section">
+      <h2>3. Third-Party Services &amp; Network Requests</h2>
+      <p>Your device communicates directly with external services only as needed for the features you use:</p>
+      <ul>
+        <li><strong>YouTube Music:</strong> Used to search, stream audio/video, and—when you choose to sign in—sync your likes, library, and playlists.</li>
+        <li><strong>Lyric Providers:</strong> Song title, artist, album, and duration may be sent directly from your device to lyric sources (such as Better Lyrics, QQ Music, NetEase, KuGou, LyricsPlus, Bini, LRCLIB, Unison, Genius, and YouTube Music) to display synced lyrics.</li>
+        <li><strong>Lyric Translation (Optional):</strong> Off by default. When enabled, lyric text is sent to Google Translate to display translated lines.</li>
+        <li><strong>Social Presence (Optional):</strong> Off by default. If configured, Discord Rich Presence and Telegram Live Presence send your current track status using the credentials you provide.</li>
+        <li><strong>Listen Together (Local Network Only):</strong> Connects directly to other devices on the same Wi-Fi network or hotspot using a 4-digit session code. No external server is used and nothing is retained after the session ends.</li>
+      </ul>
+    </section>
+
+    <section class="doc-section">
+      <h2>4. App Permissions</h2>
+      <ul>
+        <li><strong>Internet &amp; Network State:</strong> Required for streaming music, fetching lyrics, and local Wi-Fi Listen Together sessions.</li>
+        <li><strong>Audio / Media Storage:</strong> Optional; used only if you browse or play local audio files or save lyrics into local music files.</li>
+        <li><strong>Microphone:</strong> Optional; used only when you trigger voice search.</li>
+        <li><strong>Notifications &amp; Foreground Service:</strong> Used for media playback controls and background download progress.</li>
+      </ul>
+    </section>
+
+    <section class="doc-section">
+      <h2>5. Data Deletion &amp; Control</h2>
+      <p>
+        You can sign out of connected services or delete all local Pulse data at any time. See our
+        <a href="./delete-account.html">Account &amp; Data Deletion</a> page for step-by-step instructions.
+      </p>
+    </section>
+
+    <section class="doc-section">
+      <h2>6. Children’s Privacy</h2>
+      <p>
+        Pulse does not knowingly collect personal information from children. Because Pulse has no backend servers, no user data is collected or retained by the developer.
+      </p>
+    </section>
+
+    <section class="doc-section">
+      <h2>7. Contact</h2>
+      <p>
+        If you have questions about this Privacy Policy, please open an issue on the
+        <a href="https://github.com/Winter-soljer/pulse/issues" target="_blank" rel="noopener">Pulse GitHub repository</a>.
+      </p>
+    </section>
+
+    <nav class="doc-nav">
+      <a href="./index.html">Pulse Home</a>
+      <a href="./delete-account.html">Account &amp; Data Deletion</a>
+      <a href="https://github.com/Winter-soljer/pulse" target="_blank" rel="noopener">GitHub Source</a>
+    </nav>
+  </main>
+
+  <footer class="footer-text">
+    <p>Pulse is free, ad-free software under GPL-3.0 · <a href="./delete-account.html">Account &amp; Data Deletion</a></p>
+  </footer>
+</body>
+</html>

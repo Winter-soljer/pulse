@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0a0a0f">
+  <meta name="description" content="How to sign out and delete your account or local data in Pulse Music.">
+  <title>Pulse Music · Account &amp; Data Deletion</title>
+  <link rel="stylesheet" href="./style.css">
+  <style>
+    .doc-card {
+      max-width: 720px;
+      width: 100%;
+      padding: 32px 28px;
+      text-align: left;
+    }
+    .doc-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 24px;
+      flex-wrap: wrap;
+    }
+    .doc-title {
+      font-size: 1.75rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 6px;
+    }
+    .doc-updated {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      margin-bottom: 24px;
+    }
+    .doc-section {
+      margin-bottom: 22px;
+    }
+    .doc-section h2 {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--text-main);
+      margin-bottom: 8px;
+    }
+    .doc-section p,
+    .doc-section li {
+      font-size: 0.94rem;
+      color: var(--text-secondary);
+      line-height: 1.65;
+    }
+    .doc-section ol,
+    .doc-section ul {
+      padding-left: 20px;
+      margin-top: 6px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .doc-section a {
+      color: var(--primary-hover);
+      text-decoration: none;
+    }
+    .doc-section a:hover {
+      text-decoration: underline;
+    }
+    .highlight-box {
+      background: var(--bg-elevated);
+      border: 1px solid var(--bg-card-border);
+      border-radius: var(--radius-md);
+      padding: 16px 18px;
+      margin-bottom: 22px;
+      font-size: 0.94rem;
+      color: var(--text-secondary);
+      line-height: 1.6;
+    }
+    .doc-nav {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-top: 28px;
+      padding-top: 20px;
+      border-top: 1px solid var(--bg-card-border);
+    }
+    .doc-nav a {
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+      text-decoration: none;
+      padding: 8px 14px;
+      border-radius: var(--radius-full);
+      background: var(--bg-elevated);
+      border: 1px solid var(--bg-card-border);
+    }
+    .doc-nav a:hover {
+      color: var(--text-main);
+      border-color: var(--primary);
+    }
+  </style>
+</head>
+<body>
+  <div class="bg-glow-orb orb-primary"></div>
+  <div class="bg-glow-orb orb-accent"></div>
+
+  <main class="main-card doc-card">
+    <div class="doc-header">
+      <div class="brand-header" style="margin-bottom: 0;">
+        <div class="brand-icon">
+          <svg viewBox="0 0 24 24">
+            <path d="M12 3v10.55c-.59-.34-1.27-.55-2-.55-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4V7h4V3h-6z"/>
+          </svg>
+        </div>
+        <span class="brand-title">PULSE</span>
+        <span class="brand-badge">Data Deletion</span>
+      </div>
+    </div>
+
+    <h1 class="doc-title">Account &amp; Data Deletion</h1>
+    <p class="doc-updated">App: Pulse (com.techfisher.pulsestream)</p>
+
+    <div class="highlight-box">
+      <strong>Pulse has no Pulse accounts or cloud servers.</strong> All listening history, Replay stats, downloads, preferences, and optional sign-in sessions are stored solely on your Android device.
+    </div>
+
+    <section class="doc-section">
+      <h2>1. Sign Out of Connected Accounts in Pulse</h2>
+      <p>If you signed in to optional third-party services inside Pulse, you can disconnect them immediately inside the app:</p>
+      <ul>
+        <li><strong>YouTube Music:</strong> Open Pulse → <strong>Settings → Account → Sign out</strong>. This immediately deletes your YouTube Music session and cookies from the app.</li>
+        <li><strong>Discord Rich Presence:</strong> Open Pulse → <strong>Settings → Discord → Sign out of Discord</strong> to remove your stored Discord token from the device.</li>
+        <li><strong>Telegram Live Presence:</strong> Open Pulse → <strong>Settings → Telegram</strong> and clear your bot token and chat ID.</li>
+      </ul>
+    </section>
+
+    <section class="doc-section">
+      <h2>2. Delete Specific Data Inside Pulse</h2>
+      <ul>
+        <li><strong>Downloaded Songs:</strong> Open <strong>Settings → Downloads → Manage downloads</strong> to delete individual tracks or clear all downloads.</li>
+        <li><strong>Smart Downloads:</strong> Open <strong>Settings → Downloads → Clear Smart Downloads</strong> to remove automatically cached tracks.</li>
+        <li><strong>Animated Covers Cache:</strong> Open <strong>Settings → Player / Appearance</strong> and tap the cover cache options to clear saved or recent animated covers.</li>
+      </ul>
+    </section>
+
+    <section class="doc-section">
+      <h2>3. Delete All Pulse Data at Once</h2>
+      <p>To permanently erase all Pulse data—including listening history, Replay statistics, settings, signed-in sessions, and downloaded files—follow either method:</p>
+      <ol>
+        <li>Open your phone’s <strong>Settings → Apps → Pulse → Storage &amp; cache</strong> and tap <strong>Clear storage</strong> (or <strong>Clear data</strong>).</li>
+        <li>Or <strong>uninstall Pulse</strong> from your device.</li>
+      </ol>
+      <p style="margin-top: 8px;">
+        Because Pulse operates no servers, no data is retained anywhere else once removed from your device.
+      </p>
+    </section>
+
+    <section class="doc-section">
+      <h2>4. Managing Your Underlying Third-Party Accounts</h2>
+      <p>
+        Signing out of Pulse removes your session from the app, but does not delete your underlying Google, Discord, or Telegram account. To delete or manage data stored by those third-party providers:
+      </p>
+      <ul>
+        <li><strong>Google / YouTube Music:</strong> Manage or delete your Google Account and YouTube history at <a href="https://myaccount.google.com/" target="_blank" rel="noopener">myaccount.google.com</a>.</li>
+        <li><strong>Discord / Telegram:</strong> Manage your account directly through Discord or Telegram’s account settings.</li>
+      </ul>
+    </section>
+
+    <section class="doc-section">
+      <h2>5. Need Help?</h2>
+      <p>
+        If you have questions about data deletion or privacy, contact us via the
+        <a href="https://github.com/Winter-soljer/pulse/issues" target="_blank" rel="noopener">Pulse GitHub repository</a>.
+      </p>
+    </section>
+
+    <nav class="doc-nav">
+      <a href="./index.html">Pulse Home</a>
+      <a href="./privacy.html">Privacy Policy</a>
+      <a href="https://github.com/Winter-soljer/pulse" target="_blank" rel="noopener">GitHub Source</a>
+    </nav>
+  </main>
+
+  <footer class="footer-text">
+    <p>Pulse is free, ad-free software under GPL-3.0 · <a href="./privacy.html">Privacy Policy</a></p>
+  </footer>
+</body>
+</html>
